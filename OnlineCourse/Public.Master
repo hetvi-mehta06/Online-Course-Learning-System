@@ -829,6 +829,16 @@
                     </a>
                 </li>
 
+                <!-- Student Panel -->
+<li>
+    <a href="StudentDashboard.aspx">Student Panel</a>
+</li>
+
+<!-- Admin Panel -->
+<li>
+    <a href="Dashboard.aspx">Admin Panel</a>
+</li>
+
 
                 <!-- Login -->
                 <li class="ls-login">

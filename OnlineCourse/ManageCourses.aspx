@@ -1227,6 +1227,17 @@ select.course-input option {
         );
 }
 
+/* COURSE REPORT */
+
+.quick-report {
+    background:
+        linear-gradient(
+            135deg,
+            #7c3aed,
+            #2563eb
+        );
+}
+
 
 /* =========================================================
    EMPTY DATA
@@ -1819,6 +1830,8 @@ select.course-input option {
                     CssClass="quick-btn quick-feedback"
                     Text="View Feedback">
                 </asp:HyperLink>
+
+                
 
 
             </div>

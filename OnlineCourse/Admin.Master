@@ -56,6 +56,7 @@
 <a class="nav-link" href="ManageCourses.aspx">Courses</a>
 </li>
 
+
 <li class="nav-item">
 <a class="nav-link" href="ManageCategories.aspx">Categories</a>
 </li>
@@ -71,6 +72,55 @@
 <li class="nav-item">
 <a class="nav-link" href="ManageFeedback.aspx">Feedback</a>
 </li>
+
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="reportsDropdown"
+       role="button"
+       data-toggle="dropdown"
+       aria-haspopup="true"
+       aria-expanded="false">
+        Reports
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="reportsDropdown">
+
+        <li>
+            <a class="dropdown-item" href="CourseReport.aspx">
+                Course Report
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="StudentReport.aspx">
+                Student Report
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="EnrollmentReport.aspx">
+                Enrollment Report
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="CategoryReport.aspx">
+                Category Report
+            </a>
+        </li>
+
+        <li>
+            <a class="dropdown-item" href="ExamResultReport.aspx">
+                Exam Result Report
+            </a>
+        </li>
+
+    </ul>
+</li>
+
+
+   
 
 <li class="nav-item">
 <a class="nav-link" href="Logout.aspx">Logout</a>

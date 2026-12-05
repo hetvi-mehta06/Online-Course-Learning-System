@@ -34,7 +34,7 @@ namespace OnlineCourse
         {
             getcon();
 
-            string email = Session["student"].ToString();
+            string email = Convert.ToString(Session["student"]);
             int courseid = Convert.ToInt32(Session["CourseID"]);
 
             da = new SqlDataAdapter("SELECT Registration_tbl.[Full Name], Course_tbl.CourseName, Result_tbl.ExamDate, Result_tbl.ResultID FROM Result_tbl INNER JOIN Registration_tbl ON Result_tbl.StudentID = Registration_tbl.Id INNER JOIN Course_tbl ON Result_tbl.CourseID = Course_tbl.ID WHERE Registration_tbl.[Email Address] = '" + email + "' AND Result_tbl.CourseID = " + courseid, con);

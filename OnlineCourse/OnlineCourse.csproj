@@ -43,6 +43,16 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.7.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="itextsharp, Version=5.5.13.7, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.7\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
     <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
     </Reference>
@@ -81,12 +91,14 @@
     <Content Include="blog-single.html" />
     <Content Include="blog.html" />
     <Content Include="categories.aspx" />
+    <Content Include="CategoryReport.aspx" />
     <Content Include="Certificate.aspx" />
     <Content Include="contact.aspx" />
     <Content Include="contact.html" />
     <Content Include="course.aspx" />
     <Content Include="course.html" />
     <Content Include="CourseDetails.aspx" />
+    <Content Include="CourseReport.aspx" />
     <Content Include="css\ajax-loader.gif" />
     <Content Include="css\animate.css" />
     <Content Include="css\bootstrap-datepicker.css" />
@@ -102,7 +114,9 @@
     <Content Include="Dashboard.aspx" />
     <Content Include="DatabaseExam.aspx" />
     <Content Include="enrollcourse.aspx" />
+    <Content Include="EnrollmentReport.aspx" />
     <Content Include="Exam.aspx" />
+    <Content Include="ExamResultReport.aspx" />
     <Content Include="feedback.aspx" />
     <Content Include="fonts\flaticon\backup.txt" />
     <Content Include="fonts\flaticon\font\flaticon.css" />
@@ -185,6 +199,7 @@
     <Content Include="readme.txt" />
     <Content Include="register.aspx" />
     <Content Include="StudentDashboard.aspx" />
+    <Content Include="StudentReport.aspx" />
     <Content Include="TakeExam.aspx" />
     <Content Include="videolesson.aspx" />
     <Content Include="Web.config" />
@@ -225,6 +240,13 @@
     <Compile Include="categories.aspx.designer.cs">
       <DependentUpon>categories.aspx</DependentUpon>
     </Compile>
+    <Compile Include="CategoryReport.aspx.cs">
+      <DependentUpon>CategoryReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CategoryReport.aspx.designer.cs">
+      <DependentUpon>CategoryReport.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Certificate.aspx.cs">
       <DependentUpon>Certificate.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -253,6 +275,13 @@
     <Compile Include="CourseDetails.aspx.designer.cs">
       <DependentUpon>CourseDetails.aspx</DependentUpon>
     </Compile>
+    <Compile Include="CourseReport.aspx.cs">
+      <DependentUpon>CourseReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CourseReport.aspx.designer.cs">
+      <DependentUpon>CourseReport.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Dashboard.aspx.cs">
       <DependentUpon>Dashboard.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -274,12 +303,26 @@
     <Compile Include="enrollcourse.aspx.designer.cs">
       <DependentUpon>enrollcourse.aspx</DependentUpon>
     </Compile>
+    <Compile Include="EnrollmentReport.aspx.cs">
+      <DependentUpon>EnrollmentReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EnrollmentReport.aspx.designer.cs">
+      <DependentUpon>EnrollmentReport.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Exam.aspx.cs">
       <DependentUpon>Exam.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Exam.aspx.designer.cs">
       <DependentUpon>Exam.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExamResultReport.aspx.cs">
+      <DependentUpon>ExamResultReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExamResultReport.aspx.designer.cs">
+      <DependentUpon>ExamResultReport.aspx</DependentUpon>
     </Compile>
     <Compile Include="feedback.aspx.cs">
       <DependentUpon>feedback.aspx</DependentUpon>
@@ -443,6 +486,13 @@
     <Compile Include="StudentDashboard.aspx.designer.cs">
       <DependentUpon>StudentDashboard.aspx</DependentUpon>
     </Compile>
+    <Compile Include="StudentReport.aspx.cs">
+      <DependentUpon>StudentReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StudentReport.aspx.designer.cs">
+      <DependentUpon>StudentReport.aspx</DependentUpon>
+    </Compile>
     <Compile Include="TakeExam.aspx.cs">
       <DependentUpon>TakeExam.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -580,6 +630,9 @@
   <ItemGroup>
     <Folder Include="Public\" />
     <Folder Include="Student\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
